@@ -1,0 +1,12 @@
+services:
+  portal:
+    build: .
+    image: portal-pacientes
+    container_name: portal-pacientes
+    ports:
+      - "5000:5000"
+    volumes:
+      # persistir datos en el host (la base y las fotos quedan fuera del contenedor)
+      - ./pacientes.db:/app/pacientes.db
+      - ./fotos:/app/fotos
+    restart: unless-stopped

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.git/
+.venv/
+venv/
+pacientes_respaldo_*.db
+*.bak
+.playwright-mcp/
+INICIAR.bat
+LEEME.txt
+CLAUDE.md
