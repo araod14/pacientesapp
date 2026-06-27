@@ -1,0 +1,57 @@
+========================================================
+  PORTAL DE REGISTRO DE PACIENTES RESCATADOS
+  Hospital Perez Carreno
+========================================================
+
+QUE ES
+------
+Aplicacion web para registrar pacientes rescatados, organizados por
+categorias (Ninos y ninas, Mujeres, Hombres, Adultos mayores), con
+foto opcional, buscador y control de duplicados.
+
+Ya viene con 95 pacientes cargados (lista del Hospital Perez Carreno).
+
+
+REQUISITO (una sola vez)
+------------------------
+1. Instalar Python: https://www.python.org/downloads/
+   IMPORTANTE: en el instalador, marcar la casilla
+   "Add Python to PATH" antes de dar a Install.
+
+
+COMO INICIAR EL PORTAL
+----------------------
+- Doble clic en el archivo  INICIAR.bat
+- Se abre una ventana negra; dejala abierta.
+- Abrir el navegador (Chrome/Edge) en:  http://localhost:5000
+
+
+COMPARTIR EN LA MISMA RED (wifi de la oficina/hospital)
+-------------------------------------------------------
+Al iniciar, la ventana negra muestra una direccion tipo:
+   http://192.168.x.x:5000
+Comparte ESE enlace con los demas equipos conectados a la misma red.
+Todos veran y editaran los mismos pacientes.
+
+
+DETENER
+-------
+Cierra la ventana negra (o pulsa Ctrl + C dentro de ella).
+
+
+ARCHIVOS
+--------
+- app.py           -> el codigo del portal
+- pacientes.db     -> base de datos (los pacientes)
+- fotos\           -> fotos de los pacientes
+- requirements.txt -> dependencias (flask)
+- INICIAR.bat      -> lanzador de un clic
+- LEEME.txt        -> este archivo
+
+
+NOTAS
+-----
+- Los datos quedan guardados en pacientes.db aunque cierres el portal.
+- Para empezar de cero (sin pacientes), borra el archivo pacientes.db
+  y vuelve a iniciar: se crea vacio automaticamente.
+========================================================
