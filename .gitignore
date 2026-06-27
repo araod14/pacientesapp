@@ -1,0 +1,24 @@
+# --- Datos sensibles de pacientes (NO versionar: contienen datos personales/médicos) ---
+pacientes.db
+pacientes_respaldo_*.db
+*.bak
+fotos/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Herramientas / editor ---
+.claude/
+.playwright-mcp/
+.vscode/
+.idea/
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
